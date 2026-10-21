@@ -181,13 +181,14 @@
     "unit_type": "Office Space"
   },
   {
-    "unit_id": "J-110",
+    "unit_id": "J-1000",
     "building_name": "Building J",
     "indoor_area": 3154,
     "service_area": 776,
     "terrace_area": 1278,
     "leased_status": "Yes",
     "category": "Office",
-    "unit_type": "Office Space"
+    "unit_type": "Office Space",
+    "former_unit_id": "J-110"
   }
 ]
