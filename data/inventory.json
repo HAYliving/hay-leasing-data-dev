@@ -190,5 +190,35 @@
     "category": "Office",
     "unit_type": "Office Space",
     "former_unit_id": "J-110"
+  },
+  {
+    "unit_id": "T-901",
+    "building_name": "Building T",
+    "indoor_area": 260,
+    "service_area": 0,
+    "terrace_area": 90,
+    "leased_status": "No",
+    "category": "",
+    "unit_type": "F&B"
+  },
+  {
+    "unit_id": "T-902",
+    "building_name": "Building T",
+    "indoor_area": 180,
+    "service_area": 0,
+    "terrace_area": 0,
+    "leased_status": "No",
+    "category": "Retail",
+    "unit_type": "Retail Shop"
+  },
+  {
+    "unit_id": "T-903",
+    "building_name": "Building T",
+    "indoor_area": 60,
+    "service_area": 0,
+    "terrace_area": 0,
+    "leased_status": "No",
+    "category": "",
+    "unit_type": "SERVICE"
   }
 ]
